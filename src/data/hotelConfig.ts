@@ -52,12 +52,12 @@ export const HOTEL_CONFIG = {
   contact: {
     primaryEmail: "ayorasuites@gmail.com",
     secondaryEmail: "sushanthshetty456.ss@gmail.com",
-    primaryPhone: "+91 99800 28502",
-    primaryPhoneClean: "+919980028502",
-    secondaryPhone: "+91 91487 03006",
-    secondaryPhoneClean: "+919148703006",
-    whatsappNumber: "919980028502",
-    whatsappUrl: "https://wa.me/919980028502",
+    primaryPhone: "+91 91487 03006",
+    primaryPhoneClean: "+919148703006",
+    secondaryPhone: "+91 99800 28502",
+    secondaryPhoneClean: "+919980028502",
+    whatsappNumber: "919148703006",
+    whatsappUrl: "https://wa.me/919148703006",
     web3formsAccessKey: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "",
     address: {
       building: "Building No: 1997/1289/9/32",

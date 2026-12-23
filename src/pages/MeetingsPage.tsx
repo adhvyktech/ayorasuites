@@ -12,7 +12,7 @@ export const MeetingsPage: React.FC<MeetingsPageProps> = ({ onOpenMeetingModal }
     "name": "Ayora Suites Conference & Meeting Facilities",
     "description": "Executive corporate meeting spaces, boardroom seminars, and corporate group accommodation on New International Airport Road near Kempegowda International Airport.",
     "url": "https://www.ayorasuites.com/meetings-events",
-    "telephone": "+919980028502",
+    "telephone": "+919148703006",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Building No: 1997/1289/9/32, New International Airport Road, Near Decathlon, Chikkajala, Kadigenahalli Gate",

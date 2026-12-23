@@ -385,7 +385,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                     <Phone className="w-4 h-4 text-ayora-muted absolute left-3 top-3 pointer-events-none" />
                     <input
                       type="tel"
-                      placeholder="+91 99800 28502"
+                      placeholder="+91 91487 03006"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${

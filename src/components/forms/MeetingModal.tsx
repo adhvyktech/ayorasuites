@@ -112,17 +112,17 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
   };
 
   return (
-    <div 
+    <div
       className="fixed inset-0 z-[60] flex flex-col justify-end sm:justify-center sm:items-center bg-black/80 backdrop-blur-sm overflow-hidden p-0 sm:p-4 animate-fade-in"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div 
+      <div
         className="bg-[#FAF7F2] w-full sm:max-w-xl max-h-[92dvh] sm:max-h-[90vh] rounded-t-2xl sm:rounded-sm shadow-2xl border border-ayora-border overflow-hidden relative flex flex-col animate-slide-up sm:animate-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
-        
+
         {/* Modal Sticky Header - Pinned & Always Visible on Mobile */}
         <div className="bg-ayora-dark text-white px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between border-b border-ayora-border-dark flex-shrink-0 sticky top-0 z-30 shadow-md">
           <div className="pr-2">
@@ -219,7 +219,7 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
-              
+
               {/* Name & Company */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
@@ -233,9 +233,8 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
                       placeholder="Contact person"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${
-                        errors.name ? 'border-red-400' : 'border-ayora-border'
-                      }`}
+                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${errors.name ? 'border-red-400' : 'border-ayora-border'
+                        }`}
                     />
                   </div>
                   {errors.name && <p className="text-[11px] text-red-600 mt-1">{errors.name}</p>}
@@ -252,9 +251,8 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
                       placeholder="Company name"
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${
-                        errors.company ? 'border-red-400' : 'border-ayora-border'
-                      }`}
+                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${errors.company ? 'border-red-400' : 'border-ayora-border'
+                        }`}
                     />
                   </div>
                   {errors.company && <p className="text-[11px] text-red-600 mt-1">{errors.company}</p>}
@@ -274,9 +272,8 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
                       placeholder="name@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${
-                        errors.email ? 'border-red-400' : 'border-ayora-border'
-                      }`}
+                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${errors.email ? 'border-red-400' : 'border-ayora-border'
+                        }`}
                     />
                   </div>
                   {errors.email && <p className="text-[11px] text-red-600 mt-1">{errors.email}</p>}
@@ -290,12 +287,11 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
                     <Phone className="w-4 h-4 text-ayora-muted absolute left-3 top-3 pointer-events-none" />
                     <input
                       type="tel"
-                      placeholder="+91 99800 28502"
+                      placeholder="+91 91487 03006"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${
-                        errors.phone ? 'border-red-400' : 'border-ayora-border'
-                      }`}
+                      className={`w-full pl-9 pr-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${errors.phone ? 'border-red-400' : 'border-ayora-border'
+                        }`}
                     />
                   </div>
                   {errors.phone && <p className="text-[11px] text-red-600 mt-1">{errors.phone}</p>}
@@ -314,9 +310,8 @@ export const MeetingModal: React.FC<MeetingModalProps> = ({ isOpen, onClose }) =
                       min={new Date().toISOString().split('T')[0]}
                       value={formData.eventDate}
                       onChange={(e) => setFormData({ ...formData, eventDate: e.target.value })}
-                      className={`w-full px-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${
-                        errors.eventDate ? 'border-red-400' : 'border-ayora-border'
-                      }`}
+                      className={`w-full px-3 py-2.5 bg-white border text-xs text-ayora-charcoal rounded-sm focus:outline-none focus:border-ayora-gold ${errors.eventDate ? 'border-red-400' : 'border-ayora-border'
+                        }`}
                     />
                   </div>
                   {errors.eventDate && <p className="text-[11px] text-red-600 mt-1">{errors.eventDate}</p>}

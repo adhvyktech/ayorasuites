@@ -34,7 +34,7 @@ export const FAQS: FAQItem[] = [
   },
   {
     question: "How can I make a direct booking for the best tariff privileges?",
-    answer: "You can enquire and book directly through our website, call our reservations desk directly at +91 99800 28502, or send a message via WhatsApp (+91 91487 03006 / +91 99800 28502) for instant room availability and direct booking privileges."
+    answer: "You can enquire and book directly through our website, call our reservations desk directly at +91 91487 03006, or send a message via WhatsApp (+91 91487 03006 / +91 99800 28502) for instant room availability and direct booking privileges."
   }
 ];
 

@@ -12,7 +12,7 @@ export const ContactPage: React.FC = () => {
     "mainEntity": {
       "@type": "Hotel",
       "name": "Ayora Suites",
-      "telephone": "+919980028502",
+      "telephone": "+919148703006",
       "email": "ayorasuites@gmail.com",
       "address": {
         "@type": "PostalAddress",
@@ -47,7 +47,7 @@ export const ContactPage: React.FC = () => {
     <div className="pt-24 sm:pt-28 pb-20 bg-ayora-ivory">
       <SEO
         title="Contact & Reservations | Ayora Suites Bengaluru Airport Road"
-        description="Connect with Ayora Suites for instant reservations, corporate bookings, or transit support. Call +91 99800 28502, chat on WhatsApp, or email ayorasuites@gmail.com."
+        description="Connect with Ayora Suites for instant reservations, corporate bookings, or transit support. Call +91 91487 03006, chat on WhatsApp, or email ayorasuites@gmail.com."
         keywords={[
           "Ayora Suites contact number",
           "Ayora Suites phone",

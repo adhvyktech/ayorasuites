@@ -45,7 +45,7 @@ export const HomePage: React.FC<HomePageProps> = ({
     ],
     "logo": "https://www.ayorasuites.com/images/ayora-logo.png",
     "description": "Ayora Suites is a premium boutique hotel on New International Airport Road near Decathlon Chikkajala, Bengaluru. Offering luxury stays, executive conference venues, and effortless 15-min BLR airport connectivity.",
-    "telephone": "+919980028502",
+    "telephone": "+919148703006",
     "email": "ayorasuites@gmail.com",
     "priceRange": "₹₹",
     "currenciesAccepted": "INR",

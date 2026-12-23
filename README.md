@@ -23,12 +23,12 @@ Production-quality, bespoke boutique hotel website for **Ayora Suites**, designe
 ## 📍 Property & Contact Details
 - **Address:** Building No: 1997/1289/9/32, New International Airport Road, Near Decathlon, Chikkajala, Kadigenahalli Gate, Bengaluru Urban, Karnataka – 562157, India.
 - **Phone Lines:**
-  - Primary / WhatsApp: `+91 99800 28502`
-  - Reservations: `+91 91487 03006`
+  - Primary / WhatsApp: `+91 91487 03006`
+  - Reservations: `+91 99800 28502`
 - **Emails:**
   - Primary: `ayorasuites@gmail.com`
   - Additional: `sushanthshetty456.ss@gmail.com`
-- **WhatsApp Concierge Link:** `https://wa.me/919980028502`
+- **WhatsApp Concierge Link:** `https://wa.me/919148703006`
 
 ---
 
